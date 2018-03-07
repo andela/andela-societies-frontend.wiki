@@ -24,7 +24,7 @@ right before our static `proptypes`:
 just before class component:
 ```
 /**
- * @file describe what the file doues
+ * @file describe what the file does
  * @module [file-name]
  * @extends Components
  */
